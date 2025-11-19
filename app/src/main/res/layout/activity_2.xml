@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F0F4F8"
+    tools:context=".tarea">
+
+    <!-- Encabezado e Información del Usuario (lblInformacion) -->
+    <TextView
+        android:id="@+id/lblInformacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="USUARIO CONECTADO | REGISTRO DE ACTIVIDAD"
+        android:textSize="18sp"
+        android:textColor="#0D47A1"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"
+        android:gravity="center_horizontal" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Campo Fecha -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fecha de la Actividad (DD/MM/AAAA):"
+                android:textColor="#37474F"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/txtFecha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ej: 25/12/2025"
+                android:inputType="text"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Campo Título -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Título de la Actividad:"
+                android:textColor="#37474F"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/txtTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ej: Reunión con el jefe"
+                android:inputType="textCapSentences"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Campo Descripción -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Descripción Detallada:"
+                android:textColor="#37474F"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/txtDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Detalles, notas o participantes."
+                android:inputType="textMultiLine"
+                android:lines="3"
+                android:gravity="top"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Campo Lugar -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lugar o Ubicación:"
+                android:textColor="#37474F"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/txtLugar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ej: Oficina 305 / Café central"
+                android:inputType="text"
+                android:padding="10dp"
+                android:layout_marginBottom="24dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Botón de Guardar -->
+    <Button
+        android:id="@+id/btnGuardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GUARDAR ACTIVIDAD"
+        android:textSize="18sp"
+        android:backgroundTint="#4CAF50"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:onClick="cmdGuardarTarea_onClick" />
+
+
+    <!-- Botón de Listar Actividades -->
+    <Button
+        android:id="@+id/btnListar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VER LISTADO DE TAREAS"
+        android:textSize="18sp"
+        android:backgroundTint="#03A9F4"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"
+        android:onClick="cmdVerListado_onClick" />
+</LinearLayout>
